@@ -1,0 +1,16 @@
+{
+  "name": "playwright-dom-locators-via-openai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright project that uses OpenAI to infer locators from the current DOM and retries when wrong.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "codegen": "playwright codegen"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}
